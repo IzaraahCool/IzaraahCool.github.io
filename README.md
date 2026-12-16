@@ -10,6 +10,8 @@ To do list:
 - [ ] Fill Sidebar
 - [ ] Make Welcome page
 - [x] Add a **title** to the main page
+- [ ] Add changing themes
+- [ ] Add more themes
 
 ---
 
