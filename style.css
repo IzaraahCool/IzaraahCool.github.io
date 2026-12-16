@@ -1,6 +1,9 @@
 /* Colors */
 
 :root { /* Global */
+
+  --text-color: white;
+  
   --primary-color-darkest: rgb(46, 13, 63);
   --primary-color-dark: rgb(72, 26, 96);
   --primary-color: rgb(100, 42, 132);
@@ -17,6 +20,7 @@
 /* Elemnt Specific*/
 
 body {
+  color: var(--text-color);
   font-family: Roboto;
   margin: 0;
   background-color: var(--primary-color);
@@ -41,7 +45,6 @@ body {
 }
 
 .sidebarItem {
-  color: var(--secondary-color-darkest);
   text-align: center;
   margin-top: 10px;
   opacity: 0;
