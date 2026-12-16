@@ -7,9 +7,9 @@ I am not entirely sure what will be done with it. [^1]
 
 To do list: 
 - [x] Make sidebar
-- [x] Fill Sidebar
+- [ ] Fill Sidebar
 - [ ] Make Welcome page
-- [ ] Add a **title** to the main page
+- [x] Add a **title** to the main page
 
 ---
 
