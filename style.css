@@ -1,10 +1,14 @@
 /* Colors */
 
 :root { /* Global */
+  --primary-color-darkest: rgb(55, 22, 22);
+  --primary-color-dark: rgb(95, 27, 27);
   --primary-color: rgb(132, 42, 42);
   --primary-color-light: rgb(212, 64, 64);
   --primary-color-lightest: rgb(252, 105, 105);
-  
+
+  --secondary-color-lightest: rgb(225, 14, 14);
+  --secondary-color-light: rgb(165, 3, 3);
   --secondary-color: rgb(106, 1, 1);
   --secondary-color-dark: rgb(61, 0, 0);
   --secondary-color-darkest: rgb(20,0,0);
