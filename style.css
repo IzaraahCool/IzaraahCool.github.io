@@ -22,14 +22,14 @@ body {
 
 .sidebar {
   justify-items: center;
-  width: 25px;
+  width: 75px;
   height: 100vh;
   position: fixed;
   background-color: var(--secondary-color);
   transition: width 0.5s, ease-in-out 0.5s;
 }
 .sidebar:hover { /* Sidebar animation Activation */
-  width: 125px;
+  width: 200px;
   .sidebarItem {
     transition-delay: 0.3s;
     opacity: 1;
@@ -44,7 +44,7 @@ body {
   transition: opacity 0.5s;
   position: relative;
   top: 0px;
-  width: 100px;
+  width: 175px;
   height: 40px;
   border-radius: 10px;
   background-color: var(--primary-color);
