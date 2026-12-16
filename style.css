@@ -1,0 +1,51 @@
+/* Colors */
+
+:root { /* Global */
+  --primary-color: rgb(132, 42, 42);
+  --primary-color-light: rgb(212, 64, 64);
+  --primary-color-lightest: rgb(252, 105, 105);
+  
+  --secondary-color: rgb(106, 1, 1);
+  --secondary-color-dark: rgb(61, 0, 0);
+  --secondary-color-darkest: rgb(20,0,0);
+}
+
+/* Elemnt Specific*/
+
+body {
+  font-family: Roboto;
+  margin: 0;
+  background-color: var(--primary-color);
+}
+
+/* Classes */
+
+.sidebar {
+  justify-items: center;
+  width: 25px;
+  height: 100vh;
+  position: fixed;
+  background-color: var(--secondary-color);
+  transition: width 0.5s, ease-in-out 0.5s;
+}
+.sidebar:hover { /* Sidebar animation Activation */
+  width: 125px;
+  .sidebarItem {
+    transition-delay: 0.3s;
+    opacity: 1;
+  }
+}
+
+.sidebarItem {
+  color: var(--secondary-color-darkest);
+  text-align: center;
+  margin-top: 10px;
+  opacity: 0;
+  transition: opacity 0.5s;
+  position: relative;
+  top: 0px;
+  width: 100px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: var(--primary-color);
+}
