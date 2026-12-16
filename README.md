@@ -13,5 +13,5 @@ To do list:
 
 ---
 
-![Epic Cat Image](zazuCat.jpeg)
+![Epic Cat Image](zazu.jpeg)
 [^1]: This is actually wrong, I will be making a website
