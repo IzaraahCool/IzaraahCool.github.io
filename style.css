@@ -78,6 +78,10 @@ body {
   border-radius: 25px;
   border: solid 5px var(--primary-color-lightest);
   overflow: hidden;
+  transition: translate 0.5s;
+}
+.mainHeader:hover {
+  translate: -2px;
 }
 
 .centerParagraph {
@@ -91,5 +95,9 @@ body {
   border-radius: 25px;
   text-align: center;
   padding: 5px;
-  border: solid 3px var(--primary-color-dark)
+  border: solid 3px var(--primary-color-dark);
+  transition: translate 0.5s;
+}
+.centerParagraph:hover {
+  translate: 2px;
 }
