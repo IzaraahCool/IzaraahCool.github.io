@@ -11,4 +11,4 @@ To do list:
 - [ ] Make Welcome page
 - [ ] Add a **title** to the main page
 
-[^1] This is actually wrong, I will be making a website
+[^1]: This is actually wrong, I will be making a website
