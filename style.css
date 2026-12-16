@@ -29,12 +29,15 @@ body {
 /* Classes */
 
 .sidebar {
+  border-top-right-radius: 50px;
+  border-bottom-right-radius: 50px;
   justify-items: center;
   width: 50px;
   height: 100vh;
   position: fixed;
   background-color: var(--secondary-color);
   transition: width 0.5s, ease-in-out 0.5s;
+  overflow-y: scroll;
 }
 .sidebar:hover { /* Sidebar animation Activation */
   width: 275px;
@@ -52,7 +55,41 @@ body {
   position: relative;
   top: 0px;
   width: 250px;
-  height: 40px;
+  height: auto;
+  padding-bottom: 10px;
+  padding-top: 10px;
   border-radius: 10px;
   background-color: var(--primary-color);
+}
+
+.mainHeader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  left: 50%;
+  top: 35px;
+  transform: translate(-50%);
+  position: relative;
+  color: var(--text-color);
+  background-color: var(--secondary-color);
+  width: 200px;
+  height: 100px;
+  border-radius: 25px;
+  border: solid 5px var(--primary-color-lightest);
+  overflow: hidden;
+}
+
+.centerParagraph {
+  position: relative;
+  background-color: var(--secondary-color-light);
+  width: 400px;
+  height: auto;
+  left: 50%;
+  transform: translate(-50%);
+  top: 75px; 
+  border-radius: 25px;
+  text-align: center;
+  padding: 5px;
+  border: solid 3px var(--primary-color-dark)
 }
